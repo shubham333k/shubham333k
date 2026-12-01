@@ -27,12 +27,12 @@ OpenAI APIs
 
 ### 🚀 Featured Projects
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[MedNavigator-AI](https://github.com/shubham333k/MedNavigator-AI )** | Healthcare RAG assistant for clinical knowledge navigation. | LangGraph, Gemini, ChromaDB |
-| **[Enterprise_RAG_Chatbot](https://github.com/shubham333k/Enterprise_RAG_Chatbot)** | A professional-grade RAG chatbot for enterprise data retrievaL. | LangChain, Vector Databases, Python |
-| **[ActionScribe](https://github.com/shubham333k/ActionScribe )** | AI-powered meeting-to-action pipeline for task automation. | LangGraph, Groq, FastAPI |
-| **[UrbanFlow](https://github.com/shubham333k/UrbanFlow )** | Intelligent urban traffic and infrastructure optimization system. | Python, AI, Data Analysis |
+| Project | What it does | Result (small test sets, see each repo) | Stack |
+|---|---|---|---|
+| [MedNavigator AI](https://github.com/shubham333k/MedNavigator-AI) | Clinical RAG system with a LangGraph differential-diagnosis agent, RBAC, PHI de-identification and audit logging | All 12 answers on a 12-query test cited their sources; 2.3 s median latency; 14 tests | LangChain, LangGraph, ChromaDB, Gemini, FastAPI, Next.js |
+| [Enterprise RAG Chatbot](https://github.com/shubham333k/Enterprise_RAG_Chatbot) | Multi-document RAG with role-based access enforced at vector-query time, PII masking and swappable LLM providers | 0 restricted chunks retrieved across 10 cross-role tests (restricted chunks surfaced in all 10 without the filter); 43 tests | FastAPI, ChromaDB, LangChain, Hugging Face MiniLM, OpenAI/Gemini/Groq |
+| [ActionScribe](https://github.com/shubham333k/ActionScribe) | 4-agent LangGraph pipeline: meeting audio/transcript to prioritized action items in Notion and Slack | Recovered 12/12 action items on a 5-transcript test set; end-to-end latency cut from ~70 s to ~9 s; 15 tests | LangGraph, Groq (Whisper, GPT-OSS-120B), FastAPI, Streamlit |
+| [UrbanFlow](https://github.com/shubham333k/UrbanFlow) | CPU-only traffic monitoring: vehicle counting, density-based adaptive signal timing, lane-violation and rash-driving detection | ~14 FPS (median per frame) at 768x432 on a 4-core Intel CPU | YOLO11n, OpenCV, Streamlit |
 
 ---
 
