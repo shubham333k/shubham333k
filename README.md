@@ -27,7 +27,7 @@ OpenAI APIs
 
 ### 🚀 Featured Projects
 
-| Project | What it does | Result (small test sets, see each repo) | Stack |
+| Project | What it does | Result (small test sets) | Stack |
 |---|---|---|---|
 | [MedNavigator AI](https://github.com/shubham333k/MedNavigator-AI) | Clinical RAG system with a LangGraph differential-diagnosis agent, RBAC, PHI de-identification and audit logging | All 12 answers on a 12-query test cited their sources; 2.3 s median latency; 14 tests | LangChain, LangGraph, ChromaDB, Gemini, FastAPI, Next.js |
 | [Enterprise RAG Chatbot](https://github.com/shubham333k/Enterprise_RAG_Chatbot) | Multi-document RAG with role-based access enforced at vector-query time, PII masking and swappable LLM providers | 0 restricted chunks retrieved across 10 cross-role tests (restricted chunks surfaced in all 10 without the filter); 43 tests | FastAPI, ChromaDB, LangChain, Hugging Face MiniLM, OpenAI/Gemini/Groq |
