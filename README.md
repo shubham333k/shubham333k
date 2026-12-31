@@ -1,8 +1,19 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=120&section=header&text=Shubham%20Kumar&fontSize=42&fontColor=ffffff&animation=twinkling" />
+</div>
+
 # Hi, I'm Shubham Kumar
 
 AI Engineer (B.Tech CSE – AI & ML, 2026) building LLM applications with tests and evaluation scripts: RAG systems, multi-agent pipelines and computer vision tools.
 
 Looking for entry-level AI Engineer / GenAI Engineer roles (Delhi NCR or relocation).
+
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubhamkumar-aiml/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubhamjhanjhot333k@gmail.com)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubham333k&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubham333k&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
