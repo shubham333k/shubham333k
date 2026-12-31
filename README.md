@@ -14,6 +14,15 @@
 
 I build LLM applications and test how they behave: RAG systems with query-time access control, multi-agent pipelines and real-time computer vision tools.
 
+## About Me
+ 
+I’m an AI engineer who builds LLM applications and then tests how they behave. My work covers RAG with query-time access control, LangGraph agent pipelines and computer vision that runs on a CPU.
+ 
+- **What I check:** whether answers cite the right source, whether a role can reach restricted data, and where the time goes in a pipeline
+- **One example:** I traced a slow agent pipeline to repeated LLM client setup and cut its run time from about 70s to 9s
+- **Looking for:** an entry-level AI / GenAI Engineer role where I can build and evaluate these systems
+
+
 ## Featured Projects
 
 ### 🔐 [Enterprise RAG Chatbot](https://github.com/shubham333k/Enterprise_RAG_Chatbot)
