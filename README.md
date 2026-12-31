@@ -139,11 +139,12 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:6366F1,100:0B0F19&height=3&animation=twinkling" width="100%" />
 
 <!-- ==================== LIVE GITHUB ANALYTICS ==================== -->
+<!-- ==================== LIVE GITHUB ANALYTICS ==================== -->
 ### `05` // Live GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shubham333k&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubham333k&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=shubham333k&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shubham333k&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
   <br/><br/>
   <img src="https://streak-stats.demolab.com?user=shubham333k&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br/><br/>
@@ -155,7 +156,6 @@
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/shubham333k/shubham333k/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
-
 <!-- ==================== ANIMATED FOOTER ==================== -->
 <div align="center">
   <b>Open to entry-level AI Engineer / GenAI Engineer roles</b><br/><br/>
