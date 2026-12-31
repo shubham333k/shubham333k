@@ -1,54 +1,63 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=120&section=header&text=Shubham%20Kumar&fontSize=42&fontColor=ffffff&animation=twinkling" />
+
+  ### AI Engineer | RAG · Multi-Agent Systems · Computer Vision
+  **B.Tech CSE (AI & ML) · 2026 · Open to Work**
+
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubhamkumar-aiml/)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubhamjhanjhot333k@gmail.com)
+  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubham333k)
 </div>
 
-# Hi, I'm Shubham Kumar
+---
 
-AI Engineer (B.Tech CSE – AI & ML, 2026) building LLM applications with tests and evaluation scripts: RAG systems, multi-agent pipelines and computer vision tools.
-
-Looking for entry-level AI Engineer / GenAI Engineer roles (Delhi NCR or relocation).
-
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubhamkumar-aiml/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubhamjhanjhot333k@gmail.com)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubham333k&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubham333k&layout=compact&theme=tokyonight&hide_border=true)
+I build production-oriented LLM applications with proper evaluation — RAG systems with access control, multi-agent pipelines, and computer vision tools. Currently looking for **entry-level AI / GenAI Engineer** roles (Delhi NCR or open to relocation).
 
 ---
 
-### 🏆 Key Achievements
-*   **Smart India Hackathon (SIH) 2025 Internal Round Finalist:** Developed innovative AI-driven solutions under the Ministry's problem statements.
-*   **CodSoft Python Programming Intern:** Built 3 Python applications (to-do list, calculator and snake game) as internship assignments.
+### 🏆 Achievements
+- **Smart India Hackathon (SIH) 2025** — Internal Round Finalist (AI solutions for Ministry problem statements)
+- **CodSoft Intern** — Built 3 Python applications during internship
 
 ---
 
-### 🛠 Tech Stack & Tools
+### 🛠️ Tech Stack
 
-- **Programming & Data:** Python, C++, SQL (MySQL, PostgreSQL), Pandas, NumPy, Scikit-learn, XGBoost, Machine Learning,
-Power BI (DAX)
-- **GenAI & NLP:**  Generative AI, NLP, LLMs, RAG, Agentic AI, Semantic Search, Embeddings, Vector Database (ChromaDB),
-Hugging Face, LangChain, LangGraph, Function Calling, LLM Evaluation, Prompt Engineering, Whisper, Gemini, Groq,
-OpenAI APIs
-- **Computer Vision:** YOLO11, OpenCV, Object Detection, Object Tracking
-- **Backend & DevOps:** FastAPI, REST APIs, JWT, RBAC, Pytest, Docker, Git, CI/CD (GitHub Actions), Streamlit, Next.js
-
+| Area | Technologies |
+|------|--------------|
+| **GenAI & Agents** | LangGraph, LangChain, RAG, ChromaDB, Gemini, Groq, OpenAI, Whisper, Prompt Engineering, LLM Evaluation |
+| **Computer Vision** | YOLO11, OpenCV, Object Detection & Tracking |
+| **Backend & DevOps** | FastAPI, JWT, RBAC, Docker, GitHub Actions, Streamlit, Next.js |
+| **Languages & Data** | Python, SQL, Pandas, NumPy, Scikit-learn, XGBoost |
 
 ---
 
 ### 🚀 Featured Projects
 
-| Project | What it does | Result (small test sets) | Stack |
-|---|---|---|---|
-| [MedNavigator AI](https://github.com/shubham333k/MedNavigator-AI) | Clinical RAG system with a LangGraph differential-diagnosis agent, RBAC, PHI de-identification and audit logging | All 12 answers on a 12-query test cited their sources; 2.3 s median latency; 14 tests | LangChain, LangGraph, ChromaDB, Gemini, FastAPI, Next.js |
-| [Enterprise RAG Chatbot](https://github.com/shubham333k/Enterprise_RAG_Chatbot) | Multi-document RAG with role-based access enforced at vector-query time, PII masking and swappable LLM providers | 0 restricted chunks retrieved across 10 cross-role tests (restricted chunks surfaced in all 10 without the filter); 43 tests | FastAPI, ChromaDB, LangChain, Hugging Face MiniLM, OpenAI/Gemini/Groq |
-| [ActionScribe](https://github.com/shubham333k/ActionScribe) | 4-agent LangGraph pipeline: meeting audio/transcript to prioritized action items in Notion and Slack | Recovered 12/12 action items on a 5-transcript test set; end-to-end latency cut from ~70 s to ~9 s; 15 tests | LangGraph, Groq (Whisper, GPT-OSS-120B), FastAPI, Streamlit |
-| [UrbanFlow](https://github.com/shubham333k/UrbanFlow) | CPU-only traffic monitoring: vehicle counting, density-based adaptive signal timing, lane-violation and rash-driving detection | ~14 FPS (median per frame) at 768x432 on a 4-core Intel CPU | YOLO11n, OpenCV, Streamlit |
+| Project | What it does | Key Result | Stack |
+|---------|--------------|------------|-------|
+| **[MedNavigator AI](https://github.com/shubham333k/MedNavigator-AI)** | Clinical RAG system with LangGraph diagnostic agent, RBAC & PHI controls | 12/12 answers cited sources · 2.3s median latency | LangGraph, ChromaDB, Gemini, FastAPI, Next.js |
+| **[Enterprise RAG Chatbot](https://github.com/shubham333k/Enterprise_RAG_Chatbot)** | Multi-document RAG with role-based access enforced at vector query time + PII masking | 0 restricted chunks retrieved in cross-role tests | FastAPI, LangChain, ChromaDB, Multi-LLM |
+| **[ActionScribe](https://github.com/shubham333k/ActionScribe)** | 4-agent LangGraph pipeline: meeting audio → prioritized action items → Notion & Slack | 12/12 action items recovered · ~9s end-to-end | LangGraph, Groq Whisper, FastAPI, Streamlit |
+| **[UrbanFlow](https://github.com/shubham333k/UrbanFlow)** | CPU-only traffic analysis: vehicle counting, adaptive signals, violation detection | ~14 FPS on 4-core Intel CPU | YOLO11n, OpenCV, Streamlit |
 
 ---
 
-### 📫 Let's Connect!
-- **LinkedIn:** [linkedin.com/in/shubham333k](https://www.linkedin.com/in/shubhamkumar-aiml/)
-- **Email:** [shubhamjhanjhot333k@gmail.com]
+<div align="center">
 
-*"Building the future, one prompt at a time."*
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubham333k&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubham333k&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+**Open to entry-level AI Engineer / GenAI Engineer roles**
+
+[LinkedIn](https://www.linkedin.com/in/shubhamkumar-aiml/) · [Email](mailto:shubhamjhanjhot333k@gmail.com)
+
+*"Building reliable AI systems, one evaluation at a time."*
+
+</div>
