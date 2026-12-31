@@ -1,6 +1,6 @@
 <!-- ==================== HERO BANNER ==================== -->
 <div align="center">
- <img src=""https://github.com/user-attachments/assets/0a9b02b1-8dd7-430d-a7d2-ea51b32c4507"" alt="Shubham Kumar — AI Engineer Banner" width="100%" />
+ <img src="https://github.com/user-attachments/assets/0a9b02b1-8dd7-430d-a7d2-ea51b32c4507" alt="Shubham Kumar — AI Engineer Banner" width="100%" />
 </div>
 
 <!-- ==================== ANIMATED TYPING EFFECT ==================== -->
