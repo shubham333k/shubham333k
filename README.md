@@ -45,7 +45,7 @@ I build production-oriented LLM applications with proper evaluation — RAG syst
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubham333k&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubham333k&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubham333k&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
